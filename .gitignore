@@ -1,0 +1,17 @@
+# Environment secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies, build output, and test artifacts
+**/node_modules/
+**/.next/
+**/dist/
+**/coverage/
+**/test-results/
+**/playwright-report/
+*.tsbuildinfo
+
+# Uploaded marketplace files
+server/uploads/
+server/private/
